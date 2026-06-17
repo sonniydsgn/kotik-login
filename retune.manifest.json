@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "components": {},
+  "responsive": {
+    "strategy": "media-queries",
+    "direction": "desktop-first"
+  },
+  "tokens": {
+    "colors": {},
+    "spacing": {},
+    "sizing": {},
+    "radii": {},
+    "borderWidths": {},
+    "shadows": {},
+    "typography": {}
+  }
+}
